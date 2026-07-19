@@ -33,3 +33,17 @@
 - [brainstorming.md](prompts/general/brainstorming.md)
 - [honest-feedback.md](prompts/general/honest-feedback.md)
 - [naming.md](prompts/general/naming.md)
+
+### theres also a script
+
+if you live in the terminal, [yai.sh](yai.sh) does the copypasting for you. no clone or install needed:
+
+```sh
+# print any prompt (run it in a terminal and it copies to your clipboard instead)
+curl -fsSL https://raw.githubusercontent.com/yohaann196/y.ai.docs/main/yai.sh | bash -s -- get emails
+
+# or install it as a real command
+curl -fsSL https://raw.githubusercontent.com/yohaann196/y.ai.docs/main/yai.sh -o /usr/local/bin/yai && chmod +x /usr/local/bin/yai
+```
+
+then its just `yai list`, `yai get emails`, and `yai apply code-quality` (appends the prompt to your project's CLAUDE.md / AGENTS.md / .cursorrules)
